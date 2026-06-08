@@ -6,5 +6,6 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
+/hosts.sh
 # Web assets are copied in by the syncWebAssets task
 app/src/main/assets/web/
